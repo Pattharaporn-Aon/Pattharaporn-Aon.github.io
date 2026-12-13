@@ -11,7 +11,7 @@ redirect_from:
 Associate Professor of Statistics, Department of Mathematics, Faculty of Science, Burapha University, Thailand  
 Head of the [Eastern Tech Fusion](https://sites.google.com/view/easterntechfusion) research center
 
-I work on statistics, data science and artificial intelligence for agricultural technology, with a focus on durian orchards in Eastern Thailand. My research covers evapotranspiration forecasting and precision irrigation, analysis of IoT sensor data from orchards, and detection of durian fruit and leaf diseases from drone imagery. I have also started research on the oceans, beginning with tidal water-level modelling in coastal estuaries.
+I work on statistics, data science and artificial intelligence for agricultural technology, with a focus on tropical fruit orchards along the Eastern Seaboard of Thailand. My research covers evapotranspiration forecasting and precision irrigation, analysis of IoT sensor data from orchards, and detection of durian fruit and leaf diseases from drone imagery. I have also started research on the oceans, beginning with tidal water-level modelling in coastal estuaries.
 
 Contact
 ======
