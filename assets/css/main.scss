@@ -44,3 +44,6 @@ html[lang="th"] .page__content { line-height: 1.75; }
 .pub-list li { margin-bottom: 0.6em; }
 
 .masthead__menu-item--lg a { white-space: nowrap; }
+
+/* Profile photo: crop to a circle around the face */
+.author__avatar img { aspect-ratio: 1 / 1; object-fit: cover; object-position: center 20%; }
