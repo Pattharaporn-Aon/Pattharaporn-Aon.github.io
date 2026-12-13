@@ -1,18 +1,19 @@
-# Authors
+# Author profiles used in the left sidebar.
+# Thai pages set "author: th" in their front matter to show this profile.
 
-Name Name:
-  name        : "Name Name"
-  uri         : "https://name.com"
-  email       : "name@name.com"
-  bio         : "This is the first name."
-  avatar      : "bio-photo-2.jpg"
-  twitter     : "name"
-  google_plus : "Name"
-
-Name2 Name2:
-  name        : "Name2 Name2"
-  email       : "name2@name2.com"
-  bio         : "I ordered what?"
-  avatar      : "bio-photo.jpg"
-  twitter     : "name2"
-  google_plus : "Name"
+th:
+  name          : "รศ.ดร.ภัทราพร ทองนิ่ม"
+  avatar        : "profile.png"
+  bio           : "รองศาสตราจารย์ สาขาวิชาสถิติ ภาควิชาคณิตศาสตร์ คณะวิทยาศาสตร์"
+  location      : "ชลบุรี ประเทศไทย"
+  employer      : "มหาวิทยาลัยบูรพา"
+  uri           : "https://sites.google.com/view/easterntechfusion"
+  uri_label     : "ศูนย์ Eastern Tech Fusion"
+  email         : "pattharaporn@buu.ac.th"
+  email_label   : "อีเมล"
+  googlescholar : "https://scholar.google.com/citations?user=Z1s8Pl0AAAAJ"
+  orcid         : "https://orcid.org/0000-0001-8904-3979"
+  researchgate  : "https://www.researchgate.net/profile/Pattharaporn-Thongnim"
+  github        : "Pattharaporn-Aon"
+  linkedin      : "pattharaporn-thongnim-831b7b256"
+  follow_label  : "ติดตาม"
