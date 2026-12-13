@@ -18,7 +18,7 @@ Conference Organization
 Invited Talks
 ======
 * **Invited Workshop Speaker**, "Practical Data Analysis and Forecasting with R for Social and Educational Research: Turning Numbers into Knowledge – Writing Methods and Results in ELT Studies." Pre-conference workshop, 12th ICBCB & ELIPro Conference 2026, SDU University, Kaskelen, Kazakhstan, 13–14 October 2026. [Workshop video](https://www.instagram.com/reels/Deet-HogDo2/) \| [Photos](https://www.instagram.com/p/DdnZTGIigKu/)
-* **Invited Speaker**, Online Seminar on Writing eBook Textbooks for Publication on Electronic Platforms, Chulalongkorn University Book Center (Chulabook), Thailand, 2026. Talk begins at 1:30:00. [Watch the video](https://www.youtube.com/watch?v=KNMrE-oTQvY&t=5400s)
+* **Invited Speaker**, Online Seminar on Writing eBook Textbooks for Publication on Electronic Platforms, Chulalongkorn University Book Center (Chulabook), Thailand, 2026. Talk begins at 1:30:00. [Watch the video](https://www.youtube.com/watch?v=KNMrE-oTQvY&t=5400s) or [Facebook](https://www.facebook.com/cubook/videos/1265699195502067/)
 * **Invited Speaker**, [ANSCSE25](https://anscse25kku.wordpress.com/anscse25-invited-speakers/), The 25th International Annual Symposium on Computational Science and Engineering, Khon Kaen University, Thailand, 2022. Talk: "Applying a Mixture Model of the Gaussian Process to Agricultural Data"
 
 Technical Program Committee
