@@ -44,7 +44,7 @@ Presentations in International Seminars and Invited Talks
 
 National Seminars and Invited Talks
 ======
-* **Invited Speaker.** "เขียนผลงานและเผยแพร่ eBook อย่างไร ให้ขายได้" [How to Write and Publish an eBook That Sells]. Chulalongkorn University Book Center (CU Book Center), Online, 1 July 2026. [Watch recording](https://www.youtube.com/live/KNMrE-oTQvY)
+* **Invited Speaker.** "เขียนผลงานและเผยแพร่ eBook อย่างไร ให้ขายได้" [How to Write and Publish an eBook That Sells]. Chulalongkorn University Book Center (CU Book Center), Online, 1 July 2026. [Watch recording](https://www.youtube.com/live/KNMrE-oTQvY) or [Facebook](https://www.facebook.com/cubook/videos/1265699195502067/)
 * **Course Instructor.** "Data Analytics in Smart Agriculture." Five-day practical training course for students of Mahidol Wittayanusorn School, Chonburi and Chanthaburi, Thailand, 20–24 April 2026.
 * **Invited Speaker (with Srinil, P.).** Farmer seminar "ลดต้นทุนปุ๋ยยาด้วยโดรนการเกษตรจากงานวิจัย" [Reducing Fertilizer and Pesticide Costs with Agricultural Drones: Findings from Research], co-organized with Kubota Mitrthae Group, Surat Thani Province, Thailand, 20 July 2024.
 * **Invited Speaker (with Srinil, P.).** Farmer seminar "ลดต้นทุนปุ๋ยยาด้วยโดรนการเกษตรจากงานวิจัย" [Reducing Fertilizer and Pesticide Costs with Agricultural Drones: Findings from Research], co-organized with Kubota Mitrthae Group, Chao Nai Durian Orchard, Khian Sa District, Surat Thani Province, Thailand, 19 July 2024.
