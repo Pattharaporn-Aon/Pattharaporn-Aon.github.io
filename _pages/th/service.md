@@ -20,7 +20,7 @@ title: "งานบริการวิชาการ"
 วิทยากรรับเชิญ
 ======
 * **วิทยากร Workshop** "Practical Data Analysis and Forecasting with R for Social and Educational Research" งาน 12th ICBCB & ELIPro Conference 2026, SDU University ประเทศคาซัคสถาน 13–14 ตุลาคม 2569 [วิดีโอ](https://www.instagram.com/reels/Deet-HogDo2/) \| [ภาพกิจกรรม](https://www.instagram.com/p/DdnZTGIigKu/)
-* **วิทยากรสัมมนาออนไลน์** การเขียนตำรา eBook เพื่อเผยแพร่บนแพลตฟอร์มอิเล็กทรอนิกส์ ศูนย์หนังสือจุฬาลงกรณ์มหาวิทยาลัย พ.ศ. 2569 (ช่วงบรรยายเริ่มที่ 1:30:00) [ดูวิดีโอ](https://www.youtube.com/watch?v=KNMrE-oTQvY&t=5400s)
+* **วิทยากรสัมมนาออนไลน์** การเขียนตำรา eBook เพื่อเผยแพร่บนแพลตฟอร์มอิเล็กทรอนิกส์ ศูนย์หนังสือจุฬาลงกรณ์มหาวิทยาลัย พ.ศ. 2569 (ช่วงบรรยายเริ่มที่ 1:30:00) [ดูวิดีโอ](https://www.youtube.com/watch?v=KNMrE-oTQvY&t=5400s) หรือ [Facebook](https://www.facebook.com/cubook/videos/1265699195502067/)
 * **วิทยากรรับเชิญ** [ANSCSE25](https://anscse25kku.wordpress.com/anscse25-invited-speakers/) The 25th International Annual Symposium on Computational Science and Engineering มหาวิทยาลัยขอนแก่น พ.ศ. 2565 หัวข้อ "Applying a Mixture Model of the Gaussian Process to Agricultural Data"
 
 กรรมการวิชาการ
