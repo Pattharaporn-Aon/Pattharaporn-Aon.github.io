@@ -24,7 +24,7 @@ repository               : "Pattharaporn-Aon/Pattharaporn-Aon.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"   # replace images/profile.png with your own photo
+  avatar           : "image.jpg"
   name             : "Pattharaporn Thongnim, Ph.D."
   pronouns         : # example: "she/her"  
   bio              : "Associate Professor of Statistics, Department of Mathematics, Faculty of Science"
