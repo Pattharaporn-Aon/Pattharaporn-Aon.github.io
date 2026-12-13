@@ -1,30 +1,30 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-#
-# NOTE that only one of the CV options should be selected, the first is for the
-#      Markdown formatted page while the second is generated using JSON.
+# Header menu. "main" is used on English pages, "th" on Thai pages (lang: th).
+# Each menu ends with a link that switches language.
 
 main:
   - title: "Publications"
     url: /publications/
-
-  - title: "Talks"
-    url: /talks/    
-
+  - title: "Conferences & Talks"
+    url: /talks/
+  - title: "Service"
+    url: /service/
+  - title: "Supervision"
+    url: /supervision/
   - title: "Teaching"
-    url: /teaching/    
-    
-  - title: "Portfolio"
-    url: /portfolio/
-        
-  - title: "Blog Posts"
-    url: /year-archive/
-    
-  - title: "CV"
-    url: /cv/
-    
-  - title: "Guide"
-    url: /markdown/
+    url: /teaching/
+  - title: "ไทย"
+    url: /th/
+
+th:
+  - title: "ผลงานตีพิมพ์"
+    url: /th/publications/
+  - title: "การประชุมวิชาการ"
+    url: /th/conferences/
+  - title: "บริการวิชาการ"
+    url: /th/service/
+  - title: "นักศึกษาในความดูแล"
+    url: /th/supervision/
+  - title: "การสอน"
+    url: /th/teaching/
+  - title: "English"
+    url: /
