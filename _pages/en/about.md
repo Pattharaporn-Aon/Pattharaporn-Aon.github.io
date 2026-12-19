@@ -13,6 +13,20 @@ Head of the [Eastern Tech Fusion](https://sites.google.com/view/easterntechfusio
 
 I work on statistics, data science and artificial intelligence for agricultural technology, with a focus on tropical fruit orchards along the Eastern Seaboard of Thailand. My research covers evapotranspiration forecasting and precision irrigation, analysis of IoT sensor data from orchards, and detection of durian fruit and leaf diseases from drone imagery. I have also started research on the oceans, beginning with tidal water-level modelling in coastal estuaries.
 
+Media & Interviews
+======
+<div style="display: flex; flex-wrap: wrap; gap: 1.25em; align-items: flex-start;">
+  <a href="https://doi.org/10.1093/jrssig/qmag099" style="flex: 0 0 150px;"><img src="/images/significance-jan2027-cover.jpg" alt="Cover of Significance, January 2027, South and South-East Asia Special Issue" width="150" style="display: block; box-shadow: 0 1px 4px rgba(0,0,0,0.25);"></a>
+  <div style="flex: 1 1 260px;" markdown="1">
+
+**Featured in *Significance***  
+I was interviewed for the "Questions answered" Q&A in the South and South-East Asia Special Issue of *Significance* (January 2027). *Significance* is the statistics magazine of the Royal Statistical Society, the American Statistical Association and the Statistical Society of Australia, published by Oxford University Press. This special issue tells the stories of statistics in South and South-East Asia.
+
+[Read the interview →](https://doi.org/10.1093/jrssig/qmag099)
+
+  </div>
+</div>
+
 Contact
 ======
 Room MA202, Department of Mathematics, Faculty of Science, Burapha University, Saen Suk, Mueang Chonburi, Chonburi 20130, Thailand  

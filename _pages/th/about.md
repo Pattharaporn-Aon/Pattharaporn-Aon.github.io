@@ -12,6 +12,20 @@ excerpt: "รศ.ดร.ภัทราพร ทองนิ่ม (Pattharapor
 
 รศ.ดร.ภัทราพร ทองนิ่ม ทำงานวิจัยด้านสถิติ วิทยาการข้อมูล และปัญญาประดิษฐ์ เพื่อพัฒนาเทคโนโลยีในภาคการเกษตร โดยเฉพาะสวนผลไม้เขตร้อนในพื้นที่ชายฝั่งทะเลตะวันออก งานวิจัยครอบคลุมการพยากรณ์การคายระเหยน้ำและการให้น้ำแบบแม่นยำ การวิเคราะห์ข้อมูลเซนเซอร์ IoT จากสวน และการตรวจจับผลทุเรียนและโรคใบจากภาพโดรน นอกจากนี้ยังเริ่มศึกษางานวิจัยด้านมหาสมุทร (Oceans) โดยเริ่มจากการสร้างแบบจำลองระดับน้ำขึ้นน้ำลงในปากแม่น้ำชายฝั่ง
 
+สื่อและการให้สัมภาษณ์
+======
+<div style="display: flex; flex-wrap: wrap; gap: 1.25em; align-items: flex-start;">
+  <a href="https://doi.org/10.1093/jrssig/qmag099" style="flex: 0 0 150px;"><img src="/images/significance-jan2027-cover.jpg" alt="ปกนิตยสาร Significance ฉบับเดือนมกราคม 2570 ฉบับพิเศษ South and South-East Asia" width="150" style="display: block; box-shadow: 0 1px 4px rgba(0,0,0,0.25);"></a>
+  <div style="flex: 1 1 260px;" markdown="1">
+
+**ได้รับเชิญให้สัมภาษณ์ในนิตยสาร *Significance***  
+ได้รับเชิญให้สัมภาษณ์ในคอลัมน์ "Questions answered" ของนิตยสาร *Significance* ฉบับพิเศษ South and South-East Asia (มกราคม 2570) *Significance* เป็นนิตยสารด้านสถิติของ Royal Statistical Society, American Statistical Association และ Statistical Society of Australia จัดพิมพ์โดย Oxford University Press ฉบับพิเศษนี้นำเสนอเรื่องราวของสถิติในภูมิภาคเอเชียใต้และเอเชียตะวันออกเฉียงใต้
+
+[อ่านบทสัมภาษณ์ →](https://doi.org/10.1093/jrssig/qmag099)
+
+  </div>
+</div>
+
 ติดต่อ
 ======
 ห้อง MA202 ภาควิชาคณิตศาสตร์ คณะวิทยาศาสตร์ มหาวิทยาลัยบูรพา ต.แสนสุข อ.เมืองชลบุรี จ.ชลบุรี 20130  
